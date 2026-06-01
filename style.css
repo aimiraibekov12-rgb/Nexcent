@@ -1,0 +1,93 @@
+
+.tung-text { 
+ display:flex;
+justify-content: space-evenly;
+align-items: center;
+}
+.logi {
+  color: green;
+  text-decoration: none;
+}
+.sigi {
+    color:aliceblue;
+    background-color: green;
+    text-decoration: none;
+}
+
+
+
+.chil{
+ width: 100%;
+display:flex;
+justify-content: space-evenly;
+align-items: center;
+}
+.chil-text {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+}
+
+
+.com {
+  color: green;
+}
+.comi {
+  color: white;
+  background-color: green;
+  text-decoration: none;
+}
+
+.chili {
+  color: aliceblue;
+  background-color: green;
+}
+.sigi {
+  background-color: green;
+}
+
+.over {
+text-align: center;
+}
+.over-img {
+display: flex;
+justify-content: space-between;
+gap: 150px;
+align-items: center;
+margin: 0 auto;
+max-width: 1150px;
+}
+
+.over-section {
+  margin-top: 60px;
+}
+
+.over-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.over-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.over-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.over-card {
+  text-align: center;
+  flex: 1;
+}
+
+.over-card img {
+  margin-bottom: 16px;
+}
